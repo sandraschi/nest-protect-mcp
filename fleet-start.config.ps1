@@ -8,9 +8,8 @@
     WebRoot      = 'web_sota'
     Backend = @{
         Kind          = 'uvicorn'
-        UvicornTarget = 'main:app'
-        WorkDir       = 'webapp\backend'
-        PythonPath    = 'webapp\backend;src'
+        UvicornTarget = 'server:app'
+        WorkDir       = 'web_sota\backend'
         SyncExtras    = @('dev')
         SyncOnStart  = $true
         Env           = @{ WEB_PORT = '10753' }
