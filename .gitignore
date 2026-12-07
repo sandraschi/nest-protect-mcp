@@ -221,3 +221,6 @@ reports/
 node_modules/
 webapp/frontend/node_modules/
 web_sota/node_modules/
+
+# editor and agent backup files
+*.bak_*
