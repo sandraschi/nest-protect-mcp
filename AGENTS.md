@@ -1,7 +1,7 @@
 # nest-protect-mcp — Agent Guide
 
 ## Overview
-ðŸ”¥ Production-ready FastMCP server for Google Nest Protect devices with real-time monitoring, device control, and alarm management
+🔥 Production-ready FastMCP server for Google Nest Protect devices with real-time monitoring, device control, and alarm management
 
 ## Entry Points
 - `uv run nest-protect-mcp` → `nest_protect_mcp.__main__:main`
